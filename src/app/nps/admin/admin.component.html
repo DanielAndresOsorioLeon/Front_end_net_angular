@@ -1,0 +1,23 @@
+<h2>Panel Administrador - Registros NPS</h2>
+
+<div *ngIf="loading">Cargando...</div>
+
+<table *ngIf="!loading" border="1" cellpadding="10">
+  <thead>
+    <tr>
+      <th>Usuario</th>
+      <th>Puntuación</th>
+      <th>Comentario</th>
+      <th>Fecha</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let r of records">
+      <td>{{ r.username }}</td>
+      <td>{{ r.score }}</td>
+      <td>{{ r.comment }}</td>
+      <td>{{ r.createdAt | date:'short' }}</td>
+    </tr>
+  </tbody>
+</table>

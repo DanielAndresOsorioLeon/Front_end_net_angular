@@ -1,0 +1,9 @@
+<h2>Califica tu experiencia</h2>
+
+<label>Puntuación (0 a 10):</label>
+<input type="number" [(ngModel)]="value" min="0" max="10" />
+
+<label>Comentario:</label>
+<textarea [(ngModel)]="comment"></textarea>
+
+<button (click)="send()">Enviar</button>

@@ -1,0 +1,8 @@
+<h2>Resultados del NPS</h2>
+
+<div *ngIf="result">
+  <p>Promotores: {{ result?.promoters }}</p>
+  <p>Detractores: {{ result?.detractors }}</p>
+  <p>Pasivos: {{ result?.passives }}</p>
+  <h3>NPS Final: {{ result?.total }}</h3>
+</div>
